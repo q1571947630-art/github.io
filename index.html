@@ -1,0 +1,63 @@
+index.html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #007bff;
+        }
+        h1 { font-size: 28px; margin-bottom: 10px; }
+        .bio { color: #666; font-size: 16px; margin-bottom: 30px; line-height: 1.6; }
+        .links a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+        .links a:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 这里用了默认卡通头像，不用改也能正常显示 -->
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=guest" alt="头像" class="avatar">
+        <h1>访客</h1>
+        <p class="bio">
+            这是一个示例个人网站，欢迎来访！
+        </p>
+        <div class="links">
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://weibo.com/">微博</a>
+            <a href="mailto:example@mail.com">联系我</a>
+        </div>
+    </div>
+</body>
+</html>
